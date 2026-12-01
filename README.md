@@ -1,6 +1,8 @@
-# Crumb Cup
+# TOURNAMENNTTTTT ARRRRCCCCCCCCCCC
 
-A first implementation of the Crumb Cup Connect Four site.
+A first implementation of the Connect Four Tournament Arc site.
+
+FULL DISCLOSURE, I VIBECODED THIS IM SORRY I HAD A FUNNY IDEA AND WANTED TO WORK ON IT ASAP
 
 ## Decisions implemented
 - Public site and public spectator view; spectators do not need accounts.
