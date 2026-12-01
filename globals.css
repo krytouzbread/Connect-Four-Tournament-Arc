@@ -13,3 +13,5 @@
 body, body * {
     font-family: 'Fredoka', sans-serif !important;
 }
+/* Contestant management */
+.contestant-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.contestant-stats>div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px}.contestant-stats strong{display:block;font-size:26px}.contestant-stats small,.contestant-row small{display:block;color:var(--muted);font-size:12px}.contestant-group h4{margin:18px 0 8px}.contestant-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.contestant-row>div{min-width:0;overflow-wrap:anywhere}.contestant-row button{flex-shrink:0}.approve-access{background:#397a53;color:white}.revoke-access{background:#f3ded8;color:#8b3832}.button:disabled{opacity:.55;cursor:not-allowed}
